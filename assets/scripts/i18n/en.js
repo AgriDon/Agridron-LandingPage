@@ -2,6 +2,7 @@ window.AgridronTranslations = window.AgridronTranslations || {};
 window.AgridronTranslations.en = {
   languageName: "English",
   nav: {
+    logoLabel: "AgriDron Solutions logo",
     primaryLabel: "Main navigation",
     home: "Home",
     features: "Features",
@@ -15,6 +16,7 @@ window.AgridronTranslations.en = {
     team: "Our team",
     demo: "Request a demo",
     appButton: "Go to App",
+    appButtonLabel: "Go to AgriDron web application",
     openMenu: "Open navigation menu",
     closeMenu: "Close navigation menu",
   },
@@ -27,7 +29,10 @@ window.AgridronTranslations.en = {
     benefitProductivity: "Increase productivity",
     benefitSafety: "Protect your team",
     tryNowCta: "Try it now",
+    tryNowLabel: "Try the AgriDron app now",
     seeAppCta: "Explore platform",
+    sceneLabel: "Visual preview of the AgriDron platform",
+    openWebAppTitle: "Open Web Application",
     livePill: "Live",
     appImageAlt: "AgriDron Solutions main control dashboard",
   },
@@ -49,31 +54,37 @@ window.AgridronTranslations.en = {
     title: "Explore AgriDron Inside",
     description:
       "Experience our cloud web application connected to our service architecture. Built for both field and office operations.",
+    tabsLabel: "Platform views",
     tabDashboard: "Operations Dashboard",
     tabDashboardTitle: "Comprehensive control dashboard",
     tabDashboardDesc:
       "Track registered farms, total hectares, active missions, and real-time weather forecasts to make timely decisions.",
     tabDashboardCta: "Open Dashboard",
+    tabDashboardImageAlt: "AgriDron operations dashboard",
     tabFincas: "Farms & Fields Management",
     tabFincasTitle: "Cartographic field mapping",
     tabFincasDesc:
       "Register properties and draw exact boundaries over satellite maps. Organize crops and monitor precise parcel dimensions.",
     tabFincasCta: "Go to Farms",
+    tabFincasImageAlt: "Farm and field management in AgriDron",
     tabMisiones: "Flight Planning",
     tabMisionesTitle: "Safe drone missions",
     tabMisionesDesc:
       "Schedule spraying flights step-by-step: select parcels, verify meteorological conditions, and specify agricultural inputs with precision.",
     tabMisionesCta: "Go to Missions",
+    tabMisionesImageAlt: "Spraying mission planning",
     tabDrones: "Drone Fleet",
     tabDronesTitle: "Your drone fleet under control",
     tabDronesDesc:
-        "Check each drone's operational status, capacity, flight hours and battery. Send drones to maintenance, report failures and review their service history.",
+      "Check each drone's operational status, capacity, flight hours and battery. Send drones to maintenance, report failures and review their service history.",
     tabDronesCta: "Go to Drones",
+    tabDronesImageAlt: "Drone fleet management in AgriDron",
     tabConfiguracion: "Settings",
     tabConfiguracionTitle: "Your account and preferences",
     tabConfiguracionDesc:
-        "Review your profile details and choose how to receive email notifications, in-app notifications and live weather alerts.",
+      "Review your profile details and choose how to receive email notifications, in-app notifications and live weather alerts.",
     tabConfiguracionCta: "Go to Settings",
+    tabConfiguracionImageAlt: "Profile and preferences settings in AgriDron",
   },
   steps: {
     title: "How it works",
@@ -94,11 +105,13 @@ window.AgridronTranslations.en = {
     farmersDescription:
       "Manage your farms, fields, and operations from a single platform.",
     farmersCta: "Manage farms & fields",
+    farmersCtaLabel: "Manage farms and fields for farmers",
     farmersImageAlt: "Farmers working in a field",
     operatorsTitle: "Operators",
     operatorsDescription:
       "Run and monitor missions with accurate, real-time information.",
     operatorsCta: "Monitor missions & drones",
+    operatorsCtaLabel: "Monitor missions and drones for operators",
     operatorsImageAlt: "Operator preparing an agricultural drone",
   },
   video: {
@@ -106,6 +119,7 @@ window.AgridronTranslations.en = {
     title: "Video About-the-Product",
     description:
       "Watch how AgriDron Solutions transforms agriculture: cutting costs, protecting personnel, and delivering millimetric spraying without chemical drift.",
+    iframeTitle: "AgriDron Solutions - Product Demo Video",
     badge: "1-3 minutes",
     titleCard: "AgriDron Solutions: Precision Agriculture in Action",
     subCard: "Autonomous drone spraying and intelligent crop monitoring",
@@ -222,6 +236,7 @@ window.AgridronTranslations.en = {
     title: "Video About-the-Team",
     description:
       "Meet the AgriDron Solutions team, our agile collaboration workflow, and each member's contribution during the project.",
+    iframeTitle: "AgriDron Solutions - Video About-the-Team",
     openYoutube: "Watch on YouTube",
   },
   footer: {

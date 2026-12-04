@@ -2,6 +2,7 @@ window.AgridronTranslations = window.AgridronTranslations || {};
 window.AgridronTranslations.es = {
   languageName: "Español",
   nav: {
+    logoLabel: "Logotipo de AgriDron Solutions",
     primaryLabel: "Navegación principal",
     home: "Inicio",
     features: "Funcionalidades",
@@ -15,6 +16,7 @@ window.AgridronTranslations.es = {
     team: "Nuestro equipo",
     demo: "Solicitar demo",
     appButton: "Ir a la App",
+    appButtonLabel: "Ir a la aplicación web de AgriDron",
     openMenu: "Abrir menú de navegación",
     closeMenu: "Cerrar menú de navegación",
   },
@@ -27,7 +29,10 @@ window.AgridronTranslations.es = {
     benefitProductivity: "Aumenta tu productividad",
     benefitSafety: "Protege a tu equipo",
     tryNowCta: "Pruébalo ahora",
+    tryNowLabel: "Probar la aplicación AgriDron ahora",
     seeAppCta: "Ver la plataforma",
+    sceneLabel: "Demostración visual de la plataforma AgriDron",
+    openWebAppTitle: "Abrir Web Application",
     livePill: "En vivo",
     appImageAlt: "Panel de control principal de la plataforma AgriDron Solutions",
   },
@@ -49,31 +54,37 @@ window.AgridronTranslations.es = {
     title: "Conoce AgriDron por dentro",
     description:
       "Explora las vistas de la aplicación web conectada a nuestra arquitectura de servicios. Diseñada para operar en campo o desde oficina.",
+    tabsLabel: "Vistas de la plataforma",
     tabDashboard: "Dashboard Operativo",
     tabDashboardTitle: "Panel de control integral",
     tabDashboardDesc:
       "Visualiza fincas registradas, hectáreas totales, misiones en curso y las condiciones climáticas en tiempo real para tomar decisiones inmediatas.",
     tabDashboardCta: "Abrir Dashboard",
+    tabDashboardImageAlt: "Dashboard de operaciones de AgriDron",
     tabFincas: "Gestión de Fincas y Parcelas",
     tabFincasTitle: "Delimitación y mapeo cartográfico",
     tabFincasDesc:
       "Registra tus predios y dibuja polígonos sobre el mapa satelital. Administra lotes de cultivo y supervisa las dimensiones exactas de tus parcelas.",
     tabFincasCta: "Ir a Fincas",
+    tabFincasImageAlt: "Gestión de fincas y parcelas en AgriDron",
     tabMisiones: "Planificación de Vuelos",
     tabMisionesTitle: "Misiones seguras con drones",
     tabMisionesDesc:
       "Programa vuelos de fumigación paso a paso: selecciona la parcela, valida el pronóstico meteorológico y define los insumos agrícolas con precisión.",
     tabMisionesCta: "Ir a Misiones",
+    tabMisionesImageAlt: "Planificación de misiones de fumigación",
     tabDrones: "Flota de Drones",
     tabDronesTitle: "Flota de drones bajo control",
     tabDronesDesc:
-        "Consulta el estado operativo, la capacidad, las horas de vuelo y la batería de cada dron. Envíalos a mantenimiento, reporta fallas y revisa su historial técnico.",
+      "Consulta el estado operativo, la capacidad, las horas de vuelo y la batería de cada dron. Envíalos a mantenimiento, reporta fallas y revisa su historial técnico.",
     tabDronesCta: "Ir a Drones",
+    tabDronesImageAlt: "Gestión de la flota de drones en AgriDron",
     tabConfiguracion: "Configuración",
     tabConfiguracionTitle: "Tu cuenta y preferencias",
     tabConfiguracionDesc:
-        "Revisa los datos de tu perfil y elige cómo recibir notificaciones por correo, en la app y alertas climáticas en vivo.",
+      "Revisa los datos de tu perfil y elige cómo recibir notificaciones por correo, en la app y alertas climáticas en vivo.",
     tabConfiguracionCta: "Ir a Configuración",
+    tabConfiguracionImageAlt: "Configuración de perfil y preferencias en AgriDron",
   },
   steps: {
     title: "Cómo funciona",
@@ -94,11 +105,13 @@ window.AgridronTranslations.es = {
     farmersDescription:
       "Gestiona tus fincas, parcelas y operaciones desde una sola plataforma.",
     farmersCta: "Gestionar fincas y parcelas",
+    farmersCtaLabel: "Gestionar fincas y parcelas para agricultores",
     farmersImageAlt: "Agricultores trabajando en el campo",
     operatorsTitle: "Operadores",
     operatorsDescription:
       "Ejecuta y monitorea las misiones con información precisa y en tiempo real.",
     operatorsCta: "Monitorear misiones y drones",
+    operatorsCtaLabel: "Monitorear misiones y drones para operadores",
     operatorsImageAlt: "Operador preparando un dron agrícola",
   },
   video: {
@@ -106,6 +119,7 @@ window.AgridronTranslations.es = {
     title: "Video About-the-Product",
     description:
       "Conoce cómo AgriDron Solutions transforma las labores agrícolas: reducción de costos, protección de los operarios y fumigación milimétrica sin desperdicio.",
+    iframeTitle: "AgriDron Solutions - Video demostrativo del producto",
     badge: "1-3 minutos",
     titleCard: "AgriDron Solutions: Agricultura de Precisión en Acción",
     subCard: "Fumigación autónoma con drones y monitoreo agronómico inteligente",
@@ -222,6 +236,7 @@ window.AgridronTranslations.es = {
     title: "Video About-the-Team",
     description:
       "Conoce al equipo de AgriDron Solutions, nuestra dinámica de trabajo ágil y el aporte de cada integrante durante el proyecto.",
+    iframeTitle: "AgriDron Solutions - Video sobre el equipo",
     openYoutube: "Ver en YouTube",
   },
   footer: {
