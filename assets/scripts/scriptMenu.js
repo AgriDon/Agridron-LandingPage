@@ -79,6 +79,16 @@
       if (typeof value === "string") element.setAttribute("aria-label", value);
     });
 
+    document.querySelectorAll("[data-i18n-title]").forEach((element) => {
+      const value = getTranslation(selectedLanguage, element.dataset.i18nTitle);
+      if (typeof value === "string") element.setAttribute("title", value);
+    });
+
+    document.querySelectorAll("[data-i18n-content]").forEach((element) => {
+      const value = getTranslation(selectedLanguage, element.dataset.i18nContent);
+      if (typeof value === "string") element.setAttribute("content", value);
+    });
+
     languageButtons.forEach((button) => {
       const selected = button.dataset.language === selectedLanguage;
       button.setAttribute("aria-pressed", String(selected));

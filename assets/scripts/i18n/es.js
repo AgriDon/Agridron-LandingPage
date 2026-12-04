@@ -227,10 +227,77 @@ window.AgridronTranslations.es = {
   footer: {
     links: "Enlaces",
     contact: "Contacto",
+    location: "Lima, Perú",
     terms: "Términos y condiciones",
     ethics: "Ética profesional (ACM/IEEE & CIP)",
     appLink: "Acceso a la Web Application",
     socialLabel: "Redes sociales",
+    facebookLabel: "Facebook de AgriDron",
+    linkedinLabel: "LinkedIn de AgriDron",
+    instagramLabel: "Instagram de AgriDron",
+    youtubeLabel: "YouTube de AgriDron",
     copyright: "© 2026 AgriDron Solutions. Todos los derechos reservados.",
+  },
+  terms: {
+    pageTitle: "Términos y Condiciones de Servicio | AgriDron Solutions",
+    metaDescription:
+      "Términos y Condiciones de Servicio y Código de Ética Profesional de AgriDron Solutions bajo los lineamientos ACM/IEEE y CIP.",
+    logoAriaLabel: "Volver a AgriDron Solutions",
+    backLanding: "Volver al Landing Page",
+    backLandingAria: "Volver al Landing Page de AgriDron",
+    backHome: "Regresar a la página principal",
+    title: "Términos y Condiciones de Servicio",
+    versionLabel: "Versión:",
+    versionValue: "1.2 (Ciclo 2026-20)",
+    updatedLabel: "Última actualización:",
+    updatedValue: "Octubre 2026",
+    orgLabel: "Organización:",
+    section1Title: "1. Marco Deontológico y Compromiso Ético Profesional",
+    section1Intro:
+      "AgriDron Solutions fundamenta el diseño, desarrollo, despliegue y operación de su plataforma de software en estricta conformidad con:",
+    section1Item1Lead:
+      "El Código de Ética y Práctica Profesional de Ingeniería de Software de ACM / IEEE-CS:",
+    section1Item1Body:
+      "Compromiso primordial con el interés público, asegurando que las decisiones técnicas prioricen la seguridad física de las personas, la confiabilidad de los datos y la preservación ambiental en el agro.",
+    section1Item2Lead: "El Código de Ética del Colegio de Ingenieros del Perú (CIP):",
+    section1Item2Body:
+      "Ejercicio honesto, transparente e imparcial de la ingeniería, promoviendo el desarrollo tecnológico sostenible y la custodia rigurosa de los recursos de las comunidades agrícolas.",
+    section1Alert:
+      "Todos los miembros del equipo de desarrollo, supervisores y operadores asumen el compromiso explícito de actuar con transparencia técnica, rigor en las estimaciones y responsabilidad ante cualquier incidente operativo.",
+    section2Title: "2. Propósito del Servicio y Alcance Operativo",
+    section2P1:
+      "AgriDron Solutions es una solución integral compuesta por una aplicación web (Web Application), un servicio RESTful de backend y un portal informativo (Landing Page), concebida para la planificación, simulación y monitoreo de operaciones de aspersión agrícola mediante vehículos aéreos no tripulados (drones).",
+    section2P2:
+      "El servicio no sustituye las licencias aeronáuticas oficiales ni las regulaciones impuestas por las autoridades de aviación civil (como la Dirección General de Aeronáutica Civil - DGAC en Perú), siendo responsabilidad del operador técnico contar con las certificaciones correspondientes para vuelos en campo.",
+    section3Title: "3. Confidencialidad y Privacidad de Datos Agrícolas",
+    section3Intro:
+      "Los datos cartográficos de predios, polígonos de parcelas delimitadas, historial de misiones, rendimientos de cultivo y fórmulas de agroquímicos pertenecen en su totalidad al titular de la finca o empresa agrícola registrada:",
+    section3Item1:
+      "No se comercializarán ni compartirán datos de predios con terceros sin autorización explícita.",
+    section3Item2:
+      "El almacenamiento de datos cuenta con controles de acceso basados en roles (Role-Based Access Control).",
+    section3Item3:
+      "Las integraciones con servicios meteorológicos de terceros consultan únicamente coordenadas geográficas con el único fin de prever vientos y precipitaciones.",
+    section4Title: "4. Seguridad en Operaciones Autónomas y Geocercas",
+    section4Intro:
+      "Para mitigar cualquier riesgo de deriva química o colisión, el software exige las siguientes normas mandatorias:",
+    section4Item1Lead: "Límites meteorológicos:",
+    section4Item1Body:
+      "Si la velocidad del viento excede los 15 km/h o existe probabilidad inminente de precipitación, el sistema emitirá alertas preventivas recomendando la postergación de la misión.",
+    section4Item2Lead: "Zonas de exclusión (Geofencing):",
+    section4Item2Body:
+      "Queda terminantemente prohibido programar vuelos de aspersión sobre fuentes de agua potable, áreas de vivienda adyacentes o predios no autorizados.",
+    section4Item3Lead: "Botón de parada de emergencia:",
+    section4Item3Body:
+      "En caso de anomalías en vuelo, el operador técnico en campo debe mantener siempre la potestad de pausar o abortar la trayectoria de fumigación.",
+    section5Title: "5. Trazabilidad e Integridad de Reportes",
+    section5P1:
+      "Los reportes generados por la plataforma son documentos de auditoría agronómica. Está prohibida la alteración deliberada de bitácoras de vuelo, horas de servicio o dosis aplicadas. La plataforma conserva un historial inmutable de misiones para garantizar la certidumbre técnica ante el agricultor.",
+    section6Title: "6. Contacto y Consultas Deontológicas",
+    section6Intro:
+      "Para consultas sobre estos términos, solicitudes de retiro de datos o reportes sobre incidentes éticos y de seguridad operacional, puede comunicarse directamente con nuestro equipo:",
+    section6EmailLabel: "Correo electrónico:",
+    section6PhoneLabel: "Teléfono de soporte:",
+    section6LocationLabel: "Sede:",
   },
 };
