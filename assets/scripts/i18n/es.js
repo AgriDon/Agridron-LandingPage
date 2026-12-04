@@ -215,13 +215,9 @@ window.AgridronTranslations.es = {
     messageLabel: "¿Cómo podemos ayudarte?",
     messagePlaceholder: "Cuéntanos sobre tu operación",
     submit: "Enviar consulta",
-    formNote: "Se abrirá tu aplicación de correo para enviar el mensaje.",
-    sendingNote: "Abriendo tu aplicación de correo para completar el envío.",
-    emailSubject: "Consulta AgriDron",
-    emailName: "Nombre",
-    emailAddress: "Correo",
-    emailPlan: "Plan de interés",
-    emailMessage: "Mensaje",
+    formNote: "Respondemos todas las consultas en un plazo máximo de 24 horas hábiles.",
+    submittedNote:
+      "¡Gracias! Recibimos tu consulta. Nuestro equipo se pondrá en contacto contigo a la brevedad.",
   },
   team: {
     title: "Nuestro equipo",

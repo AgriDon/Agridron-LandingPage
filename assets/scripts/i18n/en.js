@@ -215,13 +215,9 @@ window.AgridronTranslations.en = {
     messageLabel: "How can we help?",
     messagePlaceholder: "Tell us about your operation",
     submit: "Send inquiry",
-    formNote: "Your email app will open so you can send your message.",
-    sendingNote: "Opening your email app to complete your message.",
-    emailSubject: "AgriDron inquiry",
-    emailName: "Name",
-    emailAddress: "Email",
-    emailPlan: "Plan of interest",
-    emailMessage: "Message",
+    formNote: "We respond to all inquiries within 24 business hours.",
+    submittedNote:
+      "Thank you! Your inquiry has been received. Our team will get back to you shortly.",
   },
   team: {
     title: "Our team",

@@ -189,21 +189,27 @@
     contactForm.addEventListener("submit", (event) => {
       event.preventDefault();
 
-      const formData = new FormData(contactForm);
+      if (!contactForm.checkValidity()) {
+        contactForm.reportValidity();
+        return;
+      }
+
       const language = document.documentElement.lang;
       const dictionary = translations[language].contact;
-      const name = String(formData.get("name") || "");
-      const email = String(formData.get("email") || "");
-      const plan =
-        planSelect?.selectedOptions[0]?.textContent || String(formData.get("plan") || "");
-      const message = String(formData.get("message") || "");
-      const subject = encodeURIComponent(`${dictionary.emailSubject} - ${name}`);
-      const body = encodeURIComponent(
-        `${dictionary.emailName}: ${name}\n${dictionary.emailAddress}: ${email}\n${dictionary.emailPlan}: ${plan}\n\n${dictionary.emailMessage}:\n${message}`
-      );
 
-      formNote.textContent = dictionary.sendingNote;
-      window.location.href = `mailto:info@agridron.com?subject=${subject}&body=${body}`;
+      formNote.dataset.i18n = "contact.submittedNote";
+      formNote.textContent = dictionary.submittedNote;
+      formNote.classList.add("form-note--success");
+      contactForm.reset();
+    });
+
+    contactForm.addEventListener("input", () => {
+      if (!formNote.classList.contains("form-note--success")) return;
+
+      const language = document.documentElement.lang;
+      formNote.classList.remove("form-note--success");
+      formNote.dataset.i18n = "contact.formNote";
+      formNote.textContent = translations[language].contact.formNote;
     });
   }
 })();

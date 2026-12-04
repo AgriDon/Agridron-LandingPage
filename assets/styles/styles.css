@@ -2515,6 +2515,15 @@ body {
   text-align: center;
 }
 
+.form-note--success {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(29, 162, 126, 0.35);
+  background: rgba(29, 162, 126, 0.1);
+  color: #0c5a4f;
+  font-weight: 600;
+}
+
 .footer-links a,
 .footer-contact a {
   color: inherit;
